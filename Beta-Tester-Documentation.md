@@ -7,6 +7,8 @@ Signing up to be a Beta Tester is not a commitment. You do not have to give a re
 2. **Use Slipbox for a short amount of time everyday** to record what you learned during the next month, January 2021.
 3. **Provide feedback.** I will prompt feedback on the weekends with the email you provide. You can choose to respond directly to the email with free-form feedback. I will also include questions if you prefer to answer questions to provide feedback. I can also set up time via video chat if that is preferable. The point is that I'll accept feedback in any form. All feedback is accepted and desired.
 
+That's all! [Click here to see how to get started!](https://github.com/varunbhoopalam/slipbox#how-do-i-get-started)
+
 
 ## Suggested workflow
 - Take notes any way that is convenient to you throughout the day
