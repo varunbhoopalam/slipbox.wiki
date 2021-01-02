@@ -9,7 +9,9 @@ Signing up to be a Beta Tester is not a commitment. You do not have to give a re
 
 That's all! 
 [Click here to see how to get started!](https://github.com/varunbhoopalam/slipbox#how-do-i-get-started)
+
 [Click here for my suggested workflow!](https://github.com/varunbhoopalam/slipbox/blob/master/README.md#workflow-suggestions)
+
 [Some people have trouble getting started, you're not alone if you do too!](https://github.com/varunbhoopalam/slipbox/blob/master/README.md#getting-started-woes)
 
 ## Why Beta Testers
