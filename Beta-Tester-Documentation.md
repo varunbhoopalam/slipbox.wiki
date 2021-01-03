@@ -13,6 +13,8 @@ That's all!
 
 [Click here for my suggested workflow!](https://github.com/varunbhoopalam/slipbox/blob/master/README.md#workflow-suggestions)
 
+[Click here to learn more about the app!](https://github.com/varunbhoopalam/slipbox#slipbox---external-mind-storage)
+
 [Some people have trouble getting started, you're not alone if you do too!](https://github.com/varunbhoopalam/slipbox/blob/master/README.md#getting-started-woes)
 
 ## Why Beta Testers
