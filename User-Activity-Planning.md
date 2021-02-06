@@ -26,6 +26,7 @@ If a user is desiring categories they most likely aren't taking advantage of the
 
 ### DISCOVERY MODE
 * Discover new arguments
+* Orphan notes (not attached to a question)
 
 ### EXPORT MODE
 * Rough draft/projects
@@ -42,3 +43,8 @@ Users could benefit from adopting different habits and working inside of a frame
 * "write notes in a way that if you completely forgot ever writing the note or where it came from, you could read it again and immediately understand what the note was about"
   * The point of this app is that you don't need to memorize, you don't have to keep everything in your head. Focus on the difficult task of concisely writing thoughts down.
 * "this is a bottom up approach. follow your interests. all this app asks you to do is write down what you learn in a day and at the end of the day put it inside of the app in a smart way.
+
+## Life coaching
+* Would people pay for individualized coaching?
+* How do I give feedback to users on how to act outside of the app? 
+  * Growth mindset, read w/ a pen, let your interests guide you
