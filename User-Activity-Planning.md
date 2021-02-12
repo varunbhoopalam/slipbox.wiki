@@ -24,14 +24,29 @@ If a user is desiring categories they most likely aren't taking advantage of the
     * This one is straightforward, just add a source from an existing list.
     * If they input a new source, they should be able to indicate if they want to create an accompanying literature note (source)
 
+* Create mode for questions?
+* Create mode for sources?
+
 ### DISCOVERY MODE
 * Discover new arguments
 * Orphan notes (not attached to a question)
+  * Need a better word for orphan
+* Way of going back through the create link flow from discovery mode, not just for orphaned notes but we'll have to treat them differently because there may be existing connections that the current flow can't account for.
+  * In what situations would a user want to do this?
+* Way of editing an existing item - full screen mode?
+  * In what situations would a user want to do this? 
 
 ### EXPORT MODE
 * Rough draft/projects
+  * I think I would like to be able to import "questions" into a project for the purpose of eventually exporting a linear argument/rough draft
+    * Does it make sense to have slipbox make sensible defaults when it comes to a first attempt at a linear order and then allow the user to change the order of the notes, remove notes, etc..
+    * Then the user could download a file with the notes as plain text or in some kind of document with the notes in the specified user order with links to the sources used that are downloaded in a separate document?
+    * Do these projects have to be persisted in the slipbox?
+    * It feels like scope creep for the user to do their actual rough draft in the app, at least for now that's way beyond an MVP feature. 
+    * Being able to make comments and notes in places in the project could be really useful to capture insight or what you're thinking at the time when you're making the order. Perhaps this is also beyond an mvp feature.
+    * What is the minimum possible functionality a project would need to export linear set of notes for the purpose of creating a rough draft on the project?
 * Collaboration
-
+  * I think it would only be possible to have a nice experience that wasn't sending text files around to collaborate if there was a server involved.
 
 
 ## User Coaching
