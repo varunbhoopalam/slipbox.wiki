@@ -20,7 +20,10 @@ If a user is desiring categories they most likely aren't taking advantage of the
     * To do this, users should have to start at a screen where they have to select an index question they've asked. After they select a question, they should be able to easily go through their notes and
       * Add a link
       * Create a "bridge" note in the case that they can't make a direct link but need a concept in between the note they want to link to
-3. Add a source
+3. Is this the entry point to a new discussion?
+    * If yes, have user write a new question/discussion
+    * If no move on to source
+4. Add a source
     * This one is straightforward, just add a source from an existing list.
     * If they input a new source, they should be able to indicate if they want to create an accompanying literature note (source)
 
