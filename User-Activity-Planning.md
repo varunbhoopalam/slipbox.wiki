@@ -32,18 +32,26 @@ If a user is desiring categories they most likely aren't taking advantage of the
 
 ### DISCOVERY MODE
 * Discover new arguments
+
 * Orphan notes (not attached to a question)
   * Need a better word for orphan
+
 * Way of going back through the create link flow from discovery mode, not just for orphaned notes but we'll have to treat them differently because there may be existing connections that the current flow can't account for.
   * In what situations would a user want to do this?
+
 * Way of editing an existing item - full screen mode?
   * In what situations would a user want to do this? 
+
 * Users find a lot of value from visualizing their entire slipbox? I think this is valuable to in terms of seeing patterns potentially but I can't say exactly what it could be valuable for. I do know that the force directed graph is probably the wrong way to visualize this information. Additionally, I think putting too much detail there could be a bad approach if the goal is to see macro level patterns. This could be the direction that the BRAIN tab goes
   * Examples of different visualizations to think about how they could apply or be more useful
     * https://observablehq.com/@d3/arc-diagram
     * https://observablehq.com/@d3/hierarchical-edge-bundling
     * https://observablehq.com/@mbostock/tree-of-life
     * https://observablehq.com/@d3/circle-packing
+
+* There should be a way of viewing questions outside of create mode. I think users would want to do the following actions while there.
+  * Update the "current understanding" of a question
+    g* Should there be a "current understanding" section of a question? Obviously it will change over time but this could be used as a temporary topic summary of an index question.
 
 ### EXPORT MODE
 * Rough draft/projects
