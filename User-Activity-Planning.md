@@ -51,7 +51,7 @@ If a user is desiring categories they most likely aren't taking advantage of the
 
 * There should be a way of viewing questions outside of create mode. I think users would want to do the following actions while there.
   * Update the "current understanding" of a question
-    g* Should there be a "current understanding" section of a question? Obviously it will change over time but this could be used as a temporary topic summary of an index question.
+    * Should there be a "current understanding" section of a question? Obviously it will change over time but this could be used as a temporary topic summary of an index question.
 
 ### EXPORT MODE
 * Rough draft/projects
