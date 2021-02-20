@@ -55,6 +55,7 @@ If a user is desiring categories they most likely aren't taking advantage of the
 
 ### EXPORT MODE
 * Rough draft/projects
+
   * I think I would like to be able to import "questions" into a project for the purpose of eventually exporting a linear argument/rough draft
     * Does it make sense to have slipbox make sensible defaults when it comes to a first attempt at a linear order and then allow the user to change the order of the notes, remove notes, etc..
     * Then the user could download a file with the notes as plain text or in some kind of document with the notes in the specified user order with links to the sources used that are downloaded in a separate document?
@@ -62,8 +63,10 @@ If a user is desiring categories they most likely aren't taking advantage of the
     * It feels like scope creep for the user to do their actual rough draft in the app, at least for now that's way beyond an MVP feature. 
     * Being able to make comments and notes in places in the project could be really useful to capture insight or what you're thinking at the time when you're making the order. Perhaps this is also beyond an MVP feature.
     * What is the minimum possible functionality a project would need to export linear set of notes for the purpose of creating a rough draft on the project?
+
 * Collaboration
   * I think it would only be possible to have a nice experience that wasn't sending text files around to collaborate if there was a server involved.
+
   * What if we had a server that didn't have authentication. Anything posted to it would be public. No moderation on it either. It's only purpose would be to allow people to post critical masses of notes along with a rough draft. People would do this to have an easily shareable thing that they could just link people to and then people could go there and comment directly on it.
     * This could also directly link any sources involved. 
       * Does source metadata have to change to accommodate this? Do we need a URL optional piece?
