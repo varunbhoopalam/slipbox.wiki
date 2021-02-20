@@ -60,10 +60,18 @@ If a user is desiring categories they most likely aren't taking advantage of the
     * Then the user could download a file with the notes as plain text or in some kind of document with the notes in the specified user order with links to the sources used that are downloaded in a separate document?
     * Do these projects have to be persisted in the slipbox?
     * It feels like scope creep for the user to do their actual rough draft in the app, at least for now that's way beyond an MVP feature. 
-    * Being able to make comments and notes in places in the project could be really useful to capture insight or what you're thinking at the time when you're making the order. Perhaps this is also beyond an mvp feature.
+    * Being able to make comments and notes in places in the project could be really useful to capture insight or what you're thinking at the time when you're making the order. Perhaps this is also beyond an MVP feature.
     * What is the minimum possible functionality a project would need to export linear set of notes for the purpose of creating a rough draft on the project?
 * Collaboration
   * I think it would only be possible to have a nice experience that wasn't sending text files around to collaborate if there was a server involved.
+  * What if we had a server that didn't have authentication. Anything posted to it would be public. No moderation on it either. It's only purpose would be to allow people to post critical masses of notes along with a rough draft. People would do this to have an easily shareable thing that they could just link people to and then people could go there and comment directly on it.
+    * This could also directly link any sources involved. 
+      * Does source metadata have to change to accommodate this? Do we need a URL optional piece?
+    * I think having a random hash or uuid on the url would be elegant. Something like the following where the user is given the url to go to after posting.
+      * shareslipbox.com/<uuid>
+    * How would I handle content moderation? Would I even need to? 
+    * What are the security vulnerabilities with this?
+      * Would it help if you could only POST to there from one domain?
 
 
 ## User Coaching
