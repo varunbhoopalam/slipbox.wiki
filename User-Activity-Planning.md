@@ -48,6 +48,7 @@ If a user is desiring categories they most likely aren't taking advantage of the
     * https://observablehq.com/@d3/hierarchical-edge-bundling
     * https://observablehq.com/@mbostock/tree-of-life
     * https://observablehq.com/@d3/circle-packing
+  * The brain could be used to observe structural similarities and differences between index questions/topics to cut down on the overall level of data being displayed and make a more useful and engaging tool/visualization
 
 * There should be a way of viewing questions outside of create mode. I think users would want to do the following actions while there.
   * Update the "current understanding" of a question
