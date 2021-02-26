@@ -32,7 +32,7 @@ If a user is desiring categories they most likely aren't taking advantage of the
 * Create mode for questions?
 * Create mode for sources?
 
-## POSSIBILITIES TO IMPELEMENT
+## Possibilities and Notes
 
 ### DISCOVERY MODE
 * Discover new arguments
