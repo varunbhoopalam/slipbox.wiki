@@ -10,7 +10,9 @@ I come to these conclusions because users of the app are reporting to me the fol
 
 If a user is desiring categories they most likely aren't taking advantage of the app's organization system in a smart way. The app is not prescriptive to **how** users should put information into it. If a user is feeling overwhelmed by the app, this could be for any number of reasons. I think prescribing ways of adding information would address some cases. Carefully crafting a user experience can give **focus** to the tasks that need them and abstract away the unnecessary ones. In the case of users not feeling like they're learning, I think this could be an opportunity for **coaching.** I think the app could also be more prescriptive in describing how users could act outside of the apps ecosystem in the name of furthering their own interests and setting them up for success on their own intellectual endeavors.
 
-## Prescriptive User Activity Planning
+# Prescriptive User Activity Planning
+
+## Implemented
 
 ### CREATE MODE
 1. Write the note
@@ -29,6 +31,8 @@ If a user is desiring categories they most likely aren't taking advantage of the
 
 * Create mode for questions?
 * Create mode for sources?
+
+## POSSIBILITIES TO IMPELEMENT
 
 ### DISCOVERY MODE
 * Discover new arguments
