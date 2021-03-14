@@ -15,36 +15,21 @@ If a user is desiring categories they most likely aren't taking advantage of the
 ## Implemented
 
 ### CREATE MODE
-1. Write the note
-    * Their focus and only objective should be solely on writing a clear and concise note with one idea.
-2. Find connections
-    * Their focus and only objective should be to further existing arguments/questions they want to answer.
-    * To do this, users should have to start at a screen where they have to select an index question they've asked. After they select a question, they should be able to easily go through their notes and
-      * Add a link
-      * Create a "bridge" note in the case that they can't make a direct link but need a concept in between the note they want to link to
-3. Is this the entry point to a new discussion?
-    * If yes, have user write a new question/discussion
-    * If no move on to source
-4. Add a source
-    * This one is straightforward, just add a source from an existing list.
-    * If they input a new source, they should be able to indicate if they want to create an accompanying literature note (source)
+Create a note sustainably with links, sources, and perhaps a new discussion
 
-* Create mode for questions?
-* Create mode for sources?
+### DISCOVERY MODE (Maybe renamed to critical mass detection
+Discovery new discussions
+
+### EDIT MODE
+See notes and discussions and break links with context
 
 ## Possibilities and Notes
-
-### DISCOVERY MODE
-* Discover new arguments
 
 * Orphan notes (not attached to a question)
   * Need a better word for orphan
 
 * Way of going back through the create link flow from discovery mode, not just for orphaned notes but we'll have to treat them differently because there may be existing connections that the current flow can't account for.
   * In what situations would a user want to do this?
-
-* Way of editing an existing item - full screen mode?
-  * In what situations would a user want to do this? 
 
 * Users find a lot of value from visualizing their entire slipbox? I think this is valuable to in terms of seeing patterns potentially but I can't say exactly what it could be valuable for. I do know that the force directed graph is probably the wrong way to visualize this information. Additionally, I think putting too much detail there could be a bad approach if the goal is to see macro level patterns. This could be the direction that the BRAIN tab goes
   * Examples of different visualizations to think about how they could apply or be more useful
@@ -53,10 +38,6 @@ If a user is desiring categories they most likely aren't taking advantage of the
     * https://observablehq.com/@mbostock/tree-of-life
     * https://observablehq.com/@d3/circle-packing
   * The brain could be used to observe structural similarities and differences between index questions/topics to cut down on the overall level of data being displayed and make a more useful and engaging tool/visualization
-
-* There should be a way of viewing questions outside of create mode. I think users would want to do the following actions while there.
-  * Update the "current understanding" of a question
-    * Should there be a "current understanding" section of a question? Obviously it will change over time but this could be used as a temporary topic summary of an index question.
 
 ### EXPORT MODE
 * Rough draft/projects
