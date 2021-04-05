@@ -21,15 +21,12 @@ Create a note sustainably with links, sources, and perhaps a new discussion
 Discovery new discussions
 
 ### EDIT MODE
-See notes and discussions and break links with context
+See notes and discussions and break links with context. Additionally you can find strays (notes not associated to discussions). Add links for notes as well.
+
+### EXPORT MODE
+Create a project by exporting one or more relevant discussions. Currently can remove notes before exporting as text file.
 
 ## Possibilities and Notes
-
-* Orphan notes (not attached to a question)
-  * Need a better word for orphan
-
-* Way of going back through the create link flow from discovery mode, not just for orphaned notes but we'll have to treat them differently because there may be existing connections that the current flow can't account for.
-  * In what situations would a user want to do this?
 
 * Users find a lot of value from visualizing their entire slipbox? I think this is valuable to in terms of seeing patterns potentially but I can't say exactly what it could be valuable for. I do know that the force directed graph is probably the wrong way to visualize this information. Additionally, I think putting too much detail there could be a bad approach if the goal is to see macro level patterns. This could be the direction that the BRAIN tab goes
   * Examples of different visualizations to think about how they could apply or be more useful
@@ -39,16 +36,8 @@ See notes and discussions and break links with context
     * https://observablehq.com/@d3/circle-packing
   * The brain could be used to observe structural similarities and differences between index questions/topics to cut down on the overall level of data being displayed and make a more useful and engaging tool/visualization
 
-### EXPORT MODE
 * Rough draft/projects
-
-  * I think I would like to be able to import "questions" into a project for the purpose of eventually exporting a linear argument/rough draft
-    * Does it make sense to have slipbox make sensible defaults when it comes to a first attempt at a linear order and then allow the user to change the order of the notes, remove notes, etc..
-    * Then the user could download a file with the notes as plain text or in some kind of document with the notes in the specified user order with links to the sources used that are downloaded in a separate document?
-    * Do these projects have to be persisted in the slipbox?
-    * It feels like scope creep for the user to do their actual rough draft in the app, at least for now that's way beyond an MVP feature. 
     * Being able to make comments and notes in places in the project could be really useful to capture insight or what you're thinking at the time when you're making the order. Perhaps this is also beyond an MVP feature.
-    * What is the minimum possible functionality a project would need to export linear set of notes for the purpose of creating a rough draft on the project?
 
 * Collaboration
   * I think it would only be possible to have a nice experience that wasn't sending text files around to collaborate if there was a server involved.
