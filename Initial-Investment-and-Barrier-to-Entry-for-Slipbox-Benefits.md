@@ -2,3 +2,9 @@ How do we celebrate the initial investment and barriers to entry to benefit from
   - what is truly the barrier to entry?
   - app requires potential lifestyle change or mindset change?
   - 
+
+Problem Hypothesis
+* 
+
+Other Hypothesis
+*
